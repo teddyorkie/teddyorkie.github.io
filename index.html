@@ -253,6 +253,10 @@
       letter-spacing: -0.02em;
     }
 
+    .project-card h3 a {
+      text-decoration: none;
+    }
+
     .project-card p {
       margin: 0;
       color: var(--muted);
@@ -264,9 +268,13 @@
       display: flex;
       flex-shrink: 0;
       align-items: center;
-      gap: 7px;
+      gap: 14px;
       color: var(--muted);
       font-size: 12px;
+    }
+
+    .project-meta a {
+      text-underline-offset: 3px;
     }
 
     .language-dot {
@@ -426,13 +434,16 @@
           <h2 id="projects-title">A project</h2>
           <a class="text-link" href="https://github.com/teddyorkie?tab=repositories" target="_blank" rel="noopener noreferrer">More on GitHub ↗</a>
         </div>
-        <a class="project-card" href="https://github.com/teddyorkie/vocab_game" target="_blank" rel="noopener noreferrer">
+        <div class="project-card">
           <div>
-            <h3>WordSpark ESL</h3>
+            <h3><a href="https://github.com/teddyorkie/vocab_game" target="_blank" rel="noopener noreferrer">WordSpark ESL ↗</a></h3>
             <p>A vocabulary and anagram learning game. Explore the source on GitHub.</p>
           </div>
-          <span class="project-meta"><span class="language-dot" aria-hidden="true"></span> GDScript <span aria-hidden="true">↗</span></span>
-        </a>
+          <div class="project-meta">
+            <span><span class="language-dot" aria-hidden="true"></span> GDScript</span>
+            <a href="https://teddyorkie.github.io/vocab_game/privacy.html" target="_blank" rel="noopener noreferrer">Privacy policy ↗</a>
+          </div>
+        </div>
       </section>
     </main>
 
